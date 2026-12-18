@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:071426,45:123B5D,100:00B4D8&text=RAJIV%20RANJAN&fontColor=EAFBFF&fontSize=58&fontAlignY=42&desc=DATA%20ANALYTICS%20%7C%20MACHINE%20LEARNING%20%7C%20BIG%20DATA&descAlignY=63&descSize=15&animation=twinkling" width="100%" alt="Rajiv Ranjan" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:071426,45:123B5D,100:00B4D8&text=RAJIV%20RANJAN&fontColor=EAFBFF&fontSize=58&fontAlignY=42&desc=DATA%20ANALYTICS%20%7C%20MACHINE%20LEARNING%20%7C%20BIG%20DATA&descAlignY=63&descSize=15&animation=twinkling" width="100%" alt="Rajiv Ranjan"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=36C5F0&center=true&vCenter=true&width=700&lines=Welcome+to+my+data+workspace;Engineering+mindset.+Analytical+thinking.;Python+%7C+SQL+%7C+Machine+Learning;Turning+data+into+meaningful+insights" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=36C5F0&center=true&vCenter=true&width=700&lines=Welcome+to+my+data+workspace;Engineering+mindset.+Analytical+thinking.;Python+%7C+SQL+%7C+Machine+Learning;Turning+data+into+meaningful+insights" alt="Animated introduction"/>
 
 <p>
 <a href="https://github.com/Rajiv-Rajan-99?tab=repositories">
@@ -71,7 +71,10 @@ Now, I'm bringing that engineering mindset into the world of data.
 ### Programming & Development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql,linux,jupyter,vscode" alt="Programming tools"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+<img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 </p>
 
 ### Data Analytics & Visualisation
@@ -249,17 +252,13 @@ BUSINESS INTELLIGENCE
 
 <div align="center">
 
-<a href="https://github.com/Rajiv-Rajan-99">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Rajiv-Rajan-99&show_icons=true&hide_border=true&bg_color=071426&title_color=36C5F0&icon_color=36C5F0&text_color=EAFBFF&rank_icon=github" alt="GitHub statistics"/>
-</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Rajiv-Ranjan-99&show_icons=true&hide_border=true&bg_color=071426&title_color=36C5F0&icon_color=36C5F0&text_color=EAFBFF&rank_icon=github" alt="GitHub statistics"/>
 
-<a href="https://github.com/Rajiv-Rajan-99">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajiv-Rajan-99&layout=compact&hide_border=true&bg_color=071426&title_color=36C5F0&text_color=EAFBFF" alt="Top programming languages"/>
-</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajiv-Ranjan-99&layout=compact&hide_border=true&bg_color=071426&title_color=36C5F0&text_color=EAFBFF" alt="Top programming languages"/>
 
 <br/>
 
-<img width="82%" src="https://streak-stats.demolab.com?user=Rajiv-Rajan-99&hide_border=true&background=071426&ring=36C5F0&fire=00B4D8&currStreakLabel=36C5F0&sideLabels=EAFBFF&currStreakNum=EAFBFF&sideNums=EAFBFF&dates=8BA7BC" alt="GitHub contribution streak"/>
+<img width="82%" src="https://streak-stats.demolab.com?user=Rajiv-Ranjan-99&hide_border=true&background=071426&ring=36C5F0&fire=00B4D8&currStreakLabel=36C5F0&sideLabels=EAFBFF&currStreakNum=EAFBFF&sideNums=EAFBFF&dates=8BA7BC" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -269,7 +268,9 @@ BUSINESS INTELLIGENCE
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajiv-Rajan-99&bg_color=071426&color=EAFBFF&line=168AAD&point=36C5F0&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" alt="Contribution activity graph"/>
+<img src="https://ghchart.rshah.org/36C5F0/Rajiv-Ranjan-99" 
+     alt="Rajiv Ranjan GitHub Contribution Graph" 
+     width="100%"/>
 
 </div>
 
@@ -279,11 +280,11 @@ BUSINESS INTELLIGENCE
 
 <div align="center">
 
-<a href="https://github.com/Rajiv-Rajan-99">
+<a href="https://github.com/Rajiv-Ranjan-99">
 <img src="https://img.shields.io/badge/GitHub-Connect-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/Rajiv-Ranjan99/">
+<a href="https://www.linkedin.com/in/rajiv-ranjan-70008a174/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
