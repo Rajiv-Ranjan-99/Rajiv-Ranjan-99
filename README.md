@@ -16,7 +16,7 @@
 
 **`PGCP BIG DATA ANALYTICS @ CDAC MUMBAI`**
 
-*An engineer by foundation. A data analyst in the making.*
+*An engineer by foundation.*
 
 <br/>
 
