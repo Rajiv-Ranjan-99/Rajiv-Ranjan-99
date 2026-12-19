@@ -16,13 +16,13 @@
 
 **`PGCP BIG DATA ANALYTICS @ CDAC MUMBAI`**
 
-*An engineer by foundation.*
+*An engineer by foundation. A data analyst in the making.*
 
 <br/>
 
 ### ⚡ NAVIGATION CONSOLE
 
-[`[ 01 ABOUT ]`](#about) · [`[ 02 STACK ]`](#stack) · [`[ 03 MODULES ]`](#modules) · [`[ 04 TIMELINE ]`](#timeline) · [`[ 05 ROADMAP ]`](#roadmap) · [`[ 06 TELEMETRY ]`](#telemetry) · [`[ 07 CONTACT ]`](#contact)
+[`[ 01 ABOUT ]`](#about) · [`[ 02 STACK ]`](#stack) · [`[ 03 TIMELINE ]`](#timeline) · [`[ 04 ROADMAP ]`](#roadmap) · [`[ 05 TELEMETRY ]`](#telemetry) · [`[ 06 CONTACT ]`](#contact)
 
 </div>
 
@@ -46,7 +46,7 @@ class RajivRanjan:
 
     superpower = "Seeing processes as systems and systems as data"
     stack      = ["Python", "SQL", "Pandas", "Scikit-learn",
-                  "Power BI", "Hadoop", "Hive", "PySpark"]
+                  "Power BI", "PySpark", "Azure Databricks"]
 
     def mission(self):
         return "Turn raw data into meaningful insight"
@@ -111,7 +111,6 @@ flowchart LR
 <a href="https://powerbi.microsoft.com/"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/></a>
 <a href="https://matplotlib.org/"><img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/></a>
 <a href="https://seaborn.pydata.org/"><img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/></a>
-<a href="https://www.microsoft.com/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/></a>
 
 </details>
 
@@ -132,103 +131,17 @@ flowchart LR
 <summary><b>🌐 &nbsp;MODULE: BIG DATA TECHNOLOGIES</b></summary>
 <br/>
 
-<a href="https://hadoop.apache.org/"><img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Hadoop"/></a>
-<a href="https://hive.apache.org/"><img src="https://img.shields.io/badge/Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black" alt="Hive"/></a>
-<a href="https://spark.apache.org/"><img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/></a>
 <a href="https://spark.apache.org/docs/latest/api/python/"><img src="https://img.shields.io/badge/PySpark-FF6F00?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/></a>
+<a href="https://azure.microsoft.com/products/databricks"><img src="https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Azure Databricks"/></a>
 
 </details>
-
-<div align="right"><a href="#top">⬆ back to top</a></div>
-
----
-
-<a name="modules"></a>
-## `03 //` PROJECT MODULES
-
-> 🛰️ Portfolio directions currently in planning. Each module will link to its repository once published.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 SALES INTELLIGENCE
-![status](https://img.shields.io/badge/STATUS-PLANNED-00E5FF?style=flat-square&labelColor=050816)
-![stack](https://img.shields.io/badge/PYTHON%20·%20SQL%20·%20POWER%20BI-1B1464?style=flat-square)
-
-<details>
-<summary><b>▸ Inspect module</b></summary>
-
-- Revenue and profitability analysis
-- Regional and product performance
-- KPI dashboard development
-- Business insights
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-### 🧹 DATA QUALITY LAB
-![status](https://img.shields.io/badge/STATUS-PLANNED-00E5FF?style=flat-square&labelColor=050816)
-![stack](https://img.shields.io/badge/PYTHON%20·%20PANDAS%20·%20NUMPY-1B1464?style=flat-square)
-
-<details>
-<summary><b>▸ Inspect module</b></summary>
-
-- Data quality assessment
-- Missing-value treatment
-- Duplicate and inconsistency handling
-- Exploratory Data Analysis
-
-</details>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 MACHINE LEARNING LAB
-![status](https://img.shields.io/badge/STATUS-PLANNED-00E5FF?style=flat-square&labelColor=050816)
-![stack](https://img.shields.io/badge/SCIKIT--LEARN%20·%20STATSMODELS-1B1464?style=flat-square)
-
-<details>
-<summary><b>▸ Inspect module</b></summary>
-
-- Data preprocessing
-- Feature engineering
-- Classification and regression
-- Statistical modelling and evaluation
-
-</details>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏭 MANUFACTURING ANALYTICS
-![status](https://img.shields.io/badge/STATUS-PLANNED-00E5FF?style=flat-square&labelColor=050816)
-![stack](https://img.shields.io/badge/PYTHON%20·%20SQL%20·%20POWER%20BI-1B1464?style=flat-square)
-
-<details>
-<summary><b>▸ Inspect module</b></summary>
-
-- Production performance analysis
-- Defect and downtime analysis
-- Operational KPIs
-- Process improvement insights
-
-</details>
-
-</td>
-</tr>
-</table>
 
 <div align="right"><a href="#top">⬆ back to top</a></div>
 
 ---
 
 <a name="timeline"></a>
-## `04 //` MISSION LOG
+## `03 //` MISSION LOG
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1B1464','primaryTextColor':'#E8FBFF','primaryBorderColor':'#00E5FF','lineColor':'#00E5FF','fontFamily':'monospace'}}}%%
@@ -287,7 +200,7 @@ timeline
 ---
 
 <a name="roadmap"></a>
-## `05 //` LEARNING ROADMAP
+## `04 //` LEARNING ROADMAP
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1B1464','primaryTextColor':'#E8FBFF','primaryBorderColor':'#00E5FF','lineColor':'#00E5FF','fontFamily':'monospace'}}}%%
@@ -309,9 +222,8 @@ mindmap
         Regression Analysis
       Model Evaluation
     Big Data
-      Hadoop & HDFS
-      Hive
-      Spark & PySpark
+      PySpark
+      Azure Databricks
     Business Intelligence
       Power BI
       Data Visualisation
@@ -323,7 +235,7 @@ mindmap
 ---
 
 <a name="telemetry"></a>
-## `06 //` LIVE TELEMETRY
+## `05 //` LIVE TELEMETRY
 
 <div align="center">
 
@@ -357,7 +269,7 @@ mindmap
 ---
 
 <a name="contact"></a>
-## `07 //` OPEN A CHANNEL
+## `06 //` OPEN A CHANNEL
 
 <div align="center">
 
